@@ -1,0 +1,8 @@
+*
+!Cargo.toml
+!Cargo.lock
+!markets.json
+!feed.sha256
+!market.sha256
+!src/
+!src/*.rs

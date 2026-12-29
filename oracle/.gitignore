@@ -1,0 +1,7 @@
+/build/
+/.lean-svm/
+*.log
+.env*
+.DS_Store
+/.percolator/
+/target/

@@ -1,0 +1,99 @@
+{
+  "portfolios": [
+    {
+      "name": "pf:flood",
+      "accounts": [
+        {
+          "kind": "hyperliquid",
+          "address": "0xda744273f80b22412417f7cfe0503f3d721f987d"
+        }
+      ]
+    },
+    {
+      "name": "pf:ansem",
+      "accounts": [
+        {
+          "kind": "solana",
+          "address": "6a7igBmQv8i2d6GhojijpVatGrsrMCUXKSNz4gQoDz3v"
+        }
+      ]
+    },
+    {
+      "name": "pf:frankdegods",
+      "accounts": [
+        {
+          "kind": "hyperliquid",
+          "address": "0x696d1265c8fc4f14797abebfae3c43ebfa9d8e28"
+        },
+        {
+          "kind": "solana",
+          "address": "498g1rVnFcnjBjpfw1xyqA1WvgQXUU8RWuELjxkjAayQ"
+        }
+      ]
+    },
+    {
+      "name": "pf:kv4rl",
+      "accounts": [
+        {
+          "kind": "hyperliquid",
+          "address": "0x1338a67b37aeaf796357d78501a0c3695c51c48e"
+        },
+        {
+          "kind": "solana",
+          "address": "33qkCrKgTSittYJrbJK3vK8inJ3gWU4zVCiGdYQytTUj"
+        }
+      ]
+    },
+    {
+      "name": "pf:rasmr",
+      "accounts": [
+        {
+          "kind": "hyperliquid",
+          "address": "0x2fbd041a069bb3d7099d55179169091cfeec4221"
+        },
+        {
+          "kind": "solana",
+          "address": "9CNyLECt2j8tnDhqxtjYk5HUhZ2b8Nwnyb7sfYN7vND2"
+        }
+      ]
+    },
+    {
+      "name": "pf:leo",
+      "accounts": [
+        {
+          "kind": "hyperliquid",
+          "address": "0xeb0f432beecf10dcc828fc1e36a3386caf634637"
+        }
+      ]
+    },
+    {
+      "name": "pf:doomer",
+      "accounts": [
+        {
+          "kind": "hyperliquid",
+          "address": "0xbf732ea04197942783e34730ed6e0f6099575d58"
+        }
+      ]
+    }
+  ],
+  "coins": [
+    {
+      "name": "sol:USELESS",
+      "symbol": "USELESS",
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "decimals": 6,
+      "exp": 4,
+      "mainPool": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "checkPool": "HsQGWEh3ib6w59rBh5n1jXmi8VXFBqKEjxozL6PGfcgb"
+    },
+    {
+      "name": "sol:STONK",
+      "symbol": "STONK",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "decimals": 9,
+      "exp": 4,
+      "mainPool": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "checkPool": "G4G5SzkbLFMhoSgHiQNeyJFt75sSDsL1rD8LVyT5xZbU"
+    }
+  ]
+}

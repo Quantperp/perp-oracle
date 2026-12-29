@@ -1,0 +1,13 @@
+Quantperp portfolio oracle
+Copyright 2026 Quantperp contributors
+
+The local market uses Percolator Lean by Anatoly Yakovenko and contributors.
+https://github.com/aeyakovenko/percolator-lean
+Revision 1ca436a9cfbe688bbb1c8f89a90acb5bc5bb0419
+
+The Lean programs use lean-svm by Anatoly Yakovenko and contributors.
+https://github.com/aeyakovenko/lean-svm
+Revision 8393f43f591e5caf7a0b4e68725d0d231bc7bc44
+
+Both upstream projects use Apache-2.0. They are built separately and remain
+unmodified. Their authors have not endorsed this integration.
